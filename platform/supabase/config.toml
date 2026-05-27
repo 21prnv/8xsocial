@@ -1,0 +1,26 @@
+# Minimal Supabase local config. `supabase start` reads this and applies
+# everything in supabase/migrations + supabase/seed on `supabase db reset`.
+project_id = "creator-comms-platform"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 17
+
+[studio]
+enabled = true
+port = 54323
+
+[realtime]
+enabled = true
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:3000"
